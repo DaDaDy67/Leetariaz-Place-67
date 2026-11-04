@@ -1,0 +1,58 @@
+
+aside {
+    background-color: rgb(255, 213, 122);
+    text-align: center;
+    padding: 25px;
+    border: 1px solid black;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: black;
+    color: rgb(250, 198, 120);
+    text-align: center;
+    padding: 20px;
+}
+#productos {
+    background-color: beige;
+    text-align: center;
+    padding: 30px;
+}
+
+#productos h2 {
+    font-size: 28px;
+    margin: 20px;
+}
+
+.producto {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    margin: 15px;
+    border: 2px solid black;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.producto img {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+}
+
+.producto h3 {
+    font-size: 18px;
+    margin: 10px;
+}
+
+.producto p {
+    font-size: 18px;
+    color: #9a7448;
+    margin: 10px;
+}
+
+.producto select {
+    padding: 8px;
+    margin: 10px;
+}
