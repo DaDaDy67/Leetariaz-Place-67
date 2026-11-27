@@ -26,7 +26,7 @@ footer {
 }
 
 .producto {
-    background-color: white;
+    background-color: beige;
     width: 250px;
     padding: 15px;
     margin: 15px;
@@ -56,3 +56,67 @@ footer {
     padding: 8px;
     margin: 10px;
 }
+
+#principal {
+    background-color: darkred;
+}
+
+.carrusel-contenedor {
+    position: relative;
+    width: 90%;
+    max-width: 900px; /* Más amplio, pero sin estirar de más las fotos */
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #111; /* Fondo oscuro por si la foto no llena todo */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  }
+  
+  .carrusel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .diapositiva {
+    min-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .diapositiva img {
+    width: 100%;
+    height: auto; /* Mantiene la proporción real sin deformar */
+    max-height: 550px; /* Tope de altura para que no se estire verticalmente */
+    object-fit: contain; /* Muestra la imagen completa sin recortarla ni pixelarla */
+    image-rendering: -webkit-optimize-contrast; /* Mejora la nitidez en Chrome/Edge */
+    display: block;
+  }
+  
+  .btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-carrusel:hover {
+    background-color: rgba(0, 0, 0, 0.85);
+  }
+  
+  .prev {
+    left: 15px;
+  }
+  
+  .next {
+    right: 15px;
+  }
+  

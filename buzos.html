@@ -1,31 +1,131 @@
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <title>Leetariaz Place</title>
-    <link rel="stylesheet" href="estilo2.css">
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
     <header>
         <h1>LEETARIAZ PLACE</h1>
-       
+
+        <nav>
+            <a href="index.html">  <button>INICIO</button>   </a> 
+             
+        </nav>
     </header>
 
     <section>
-        <h2>Ropa urbana</h2>
-        <p>Encontrá tu propio estilo con nuestra colección.</p>
-
-        <a href="index.html">
-            <button>Ver colección</button>
-        </a>
+        <h2>Nuestra colección</h2>
+        <p>Tu estilo, tus reglas.</p>
     </section>
 
-    <footer>
-        <p>Leetariaz Place - 2026</p>
-    </footer>
+  
 
-</body>
-</html>
+
+    <!-- PRODUCTOS -->
+
+    <section id="productos">
+
+        <h2>NUESTROS PRODUCTOS</h2>
+        <p>Conocé nuestra colección.</p>
+    
+        <article class="producto">
+    
+            <img src="descarga.webp" alt="Buzo negro">
+            <a href="img.html"><button>Detalles</button></a>
+    
+            <h3>Buzo Negro Oversize</h3>
+            <p>$20.000</p>
+    
+            <label>Talle:</label>
+            <select>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+    
+        </article>
+    
+        <article class="producto">
+    
+            <img src="images (2).jfif" alt="Remera blanca">
+            <a href="dyLAN THE BEST.HTML"><button>Detalles</button></a>
+    
+            <h3>Remera Blanca Boxy Fit</h3>
+            <p>$15.000</p>
+    
+            <label>Talle:</label>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+    
+        </article>
+    
+        <article class="producto">
+    
+            <img src="Dylan Gay.jfif" alt="Musculosa negra">
+            <a href="Dani.html"><button>Detalles</button></a>
+    
+            <h3>Musculosa Negra</h3>
+            <p>$40.000</p>
+    
+            <label>Talle:</label>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+    
+        </article>
+    
+    </section>
+    
+    
+    <div class="carrusel-contenedor">
+      <div class="carrusel" id="carrusel">
+        <div class="diapositiva">
+          <img src="descarga.webp" alt="Imagen 1">
+        </div>
+        <div class="diapositiva">
+          <img src="images (2).jfif" alt="Imagen 2">
+        </div>
+        <div class="diapositiva">
+          <img src="Dylan Gay.jfif" alt="Imagen 3">
+        </div>
+      </div>
+  
+      <button class="btn-carrusel prev" onclick="moverCarrusel(-1)">❮</button>
+      <button class="btn-carrusel next" onclick="moverCarrusel(1)">❯</button>
+    </div>
+  
+    <!-- 2. Pega este script al final, justo antes de cerrar </body> -->
+    <script>
+      let indiceActual = 0;
+  
+      function moverCarrusel(direccion) {
+        const diapositivas = document.querySelectorAll(".diapositiva");
+        const totalDiapositivas = diapositivas.length;
+  
+        indiceActual += direccion;
+  
+        if (indiceActual >= totalDiapositivas) {
+          indiceActual = 0;
+        } else if (indiceActual < 0) {
+          indiceActual = totalDiapositivas - 1;
+        }
+  
+        const carrusel = document.getElementById("carrusel");
+        carrusel.style.transform = `translateX(-${indiceActual * 100}%)`;
+      }
+    </script>
+  </body>
